@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === FORCE LIGHT MODE (WHITE THEME) === */
+
+body {
+    background-color: #fce7f3; /* pink-100 */
+    color: rgb(31, 31, 31);
+}
+
+/* Label */
+label {
+    color: rgb(31, 31, 31) !important;
+}
+
+/* Input */
+input,
+textarea,
+select {
+    background-color: transparent !important;
+    color: rgb(36, 36, 36) !important;
+    border-color: #f9a8d4 !important; /* pink-300 */
+}
+
+/* Placeholder */
+input::placeholder {
+    color: #fbcfe8 !important; /* pink-200 */
+}
+
+/* Fokus */
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #ec4899 !important; /* pink-500 */
+    box-shadow: 0 0 0 1px #ec4899 !important;
+}
+
+/* Error text */
+.text-red-600,
+.text-red-500 {
+    color: #fbcfe8 !important;
+}
+
+/* Remove dark mode effect */
+.dark * {
+    background-color: transparent !important;
+    color: white !important;
+}
